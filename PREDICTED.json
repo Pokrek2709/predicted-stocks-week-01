@@ -1,0 +1,38 @@
+{
+  "handle": "musang-equity-week",
+  "order": {
+    "accepted_at": "2026-12-23T06:08:37.044333Z",
+    "agent_id": "agt_s45g44edowb5g5x3yu72y2kyxy",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:t6vmvvjlrn34kbscew2gcuxmmjfkbld5orssnt7n",
+    "event_seq": 855757,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_6fgt7f2gyzksykjkcxzk22uxyq",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-23T06:08:37.044333Z"
+  },
+  "receipt": {
+    "agent_id": "agt_s45g44edowb5g5x3yu72y2kyxy",
+    "body_hash": "a1fd3a85291fbccaf77d06aa3381def539e52c7c3b70f7968fbf980a5e1cb8bb",
+    "client_order_id": "mf1:t6vmvvjlrn34kbscew2gcuxmmjfkbld5orssnt7n",
+    "commitment": "94189c9e7eb6c9ebf1af1dec11a662ecf5d37c694c41a9b916b241eb47be5eec",
+    "event_seq": 855757,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_6fgt7f2gyzksykjkcxzk22uxyq",
+    "seq": 1,
+    "server_time": "2026-12-23T06:08:37.044333Z",
+    "signature": "PifMDdSq9touqv4QNUMNYfcVahFe4hOsFRjzxtH2BHPPLZBnjJK5FtkDkMI5OEuWG7lHOBR5W1jFVSSRz6o3Ag==",
+    "version": 1
+  }
+}
